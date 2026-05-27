@@ -44,7 +44,7 @@
   "dependencies": {
     "@netlify/blobs": "^10.7.4",
     "@hono/node-server": "^1.13.7",
-    "@upstash/redis": "^1.37.0",
+    "@upstash/redis": "^1.38.0",
     "cheerio": "^1.1.2",
     "hono": "^4.11.7",
     "html2bbcode": "^1.2.6",
